@@ -50,15 +50,24 @@ The attack recovered the full AES-128 key of the assigned core:
 
 ## Running
 
-The course-provided AES core binaries and the exam handout are **not included** in this repo.
+## Repository contents
+
+| Path | What it is |
+| --- | --- |
+| `scanattack_aes.py` | The attack script |
+| `core/` | The AES core binaries for Windows, Linux (amd64, arm, arm64) and macOS (amd64, arm64) |
+| `Problem Statement.pdf` | The assignment handout |
+| `notes.txt` | My original notes from the submission |
+
+## Running
 
 ```bash
 pip install pycryptodome
-# place the core binary next to the script, then
+cp core/aes_scan_exam_ds6992_windows_amd64.exe .
 python scanattack_aes.py
 ```
 
-The script calls `aes_scan_exam_<id>_windows_amd64.exe`. To use another platform, edit `execute()` to point at the Linux or macOS build.
+The script calls `aes_scan_exam_ds6992_windows_amd64.exe` from the current folder. To use another platform, copy that build instead (`chmod +x` on Linux or macOS) and edit `execute()` to point at it.
 
 ## Skills
 

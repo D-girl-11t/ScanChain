@@ -1,0 +1,10 @@
+I have used Python language to perform the scan attack on aes
+Given the aes.exe file, I have used subprocess for it
+from Crypto.Cipher import AES           #lets use for testing because running an exe file and fetching output is taking time 
+import itertools for iterating 
+import time for calculating time
+
+have used windows.exe as i am working on windows 
+copied this exe file from brightspace to my workspace
+
+I found key which is 5261f823167e1cab01ac7f256c7a721c
